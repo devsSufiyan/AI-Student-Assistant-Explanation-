@@ -233,7 +233,7 @@ function shellHtml() {
             <div class="container-xxl">
               <div class="footer-container d-flex align-items-center justify-content-between py-4 flex-md-row flex-column">
                 <div class="mb-2 mb-md-0">
-                  AI-Based Student Study Assistant — <span class="text-body-secondary">Sneat template, pure JavaScript</span>
+                  AI-PrepWise — <span class="text-body-secondary">Sneat template, pure JavaScript</span>
                 </div>
                 <a href="#/settings" class="footer-link">Study preferences</a>
               </div>
@@ -491,7 +491,7 @@ function applyRoute() {
   document.querySelectorAll('.menu-item[data-route]').forEach((li) => {
     li.classList.toggle('active', li.dataset.route === routeKey);
   });
-  document.title = `${route.title} · Study Assistant`;
+  document.title = `${route.title} · Sufiyan`;
 
   // Block subject-dependent views until a subject exists.
   if (SUBJECT_ROUTES.has(routeKey) && state.subjects.length === 0) {
